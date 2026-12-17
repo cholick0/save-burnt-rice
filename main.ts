@@ -4,9 +4,9 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "1. Take the pot off the heat and do not stir. " +
-  "2. Spoon the top rice into a clean bowl, leaving the burnt bottom behind. " +
-  "3. Cover with a damp towel for ten minutes, then fluff and serve.";
+  "1. Off heat now, no stirring; set pot on cold, wet towel to stop the scorch. " +
+  "2. Spoon only pale top rice into a clean bowl, stopping well above dark, charred layer. " +
+  "3. Drape a damp towel over the bowl 10 minutes to lift smoke, fluff gently for separate grains: dinner saved.";
 
 const chars = [...ENTRY].length;
 if (chars < 1 || chars > 280 || !ENTRY.trim()) {
